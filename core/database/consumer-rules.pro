@@ -1,0 +1,2 @@
+-keep class com.vg.aistudio.core.database.entity.** { *; }
+-keep class * extends androidx.room.RoomDatabase { *; }

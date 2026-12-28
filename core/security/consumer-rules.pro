@@ -1,0 +1,2 @@
+-keep class com.vg.aistudio.core.security.** { *; }
+-keep class androidx.security.crypto.** { *; }

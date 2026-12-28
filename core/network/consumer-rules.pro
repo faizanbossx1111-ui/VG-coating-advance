@@ -1,0 +1,4 @@
+-keep class com.vg.aistudio.core.network.** { *; }
+-dontwarn io.ktor.**
+-dontwarn okhttp3.**
+-dontwarn retrofit2.**
